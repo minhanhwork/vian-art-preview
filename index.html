@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0908">
+  <title>Nhà đang xây — Vian Nguyễn</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b1381b' d='M1 16 16 7l15 9v9L16 16 1 25z'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="/vian-art-preview/assets/index-qej0lR14.js"></script>
+  <link rel="stylesheet" crossorigin href="/vian-art-preview/assets/index-DJDle7l9.css">
+</head>
+<body>
+<main>
+  <div class="stage">
+    <div class="light"></div><div class="spot"></div>
+    <div id="model">
+      <div id="projection" aria-hidden="true"></div>
+      <canvas tabindex="0" id="sculpture" aria-label="Dùng phím trái phải để xoay, Enter để mở tác phẩm đang chọn."></canvas>
+      <div id="still" hidden></div>
+      <div class="caption"><button id="current"></button></div>
+      <div id="interaction"><span id="guide">Kéo để xoay · Chạm để xem</span>
+      <input id="lamp" type="range" min="-100" max="100" value="0" aria-label="Dịch nguồn sáng" hidden>
+      <button id="burst">+ Tách lớp</button></div>
+    </div>
+    <header>
+      <button id="home" aria-label="Vian Nguyễn, về đầu trang">
+        <svg width="38" height="40" viewBox="0 0 38 40" fill="currentColor" aria-hidden="true">
+          <path d="m1 13 17-10v8L1 21zm19-10 17 10v8L20 11zM1 23l17-10v8L1 31zm19-10 17 10v8L20 21zM7 30l11-7v13zm13-7 11 7-11 6z"/>
+        </svg>
+        <span>Vian Nguyễn<small>Art Director</small></span>
+      </button>
+      <nav><button id="archive">Dự án <sup>33</sup></button><button id="bio">Về tôi</button><a id="contact">Liên hệ ↗</a></nav>
+    </header>
+    <article>
+      <div class="eyebrow"><span id="number">01</span><i></i><span id="chapter">Chạm đất</span></div>
+      <h1>Nhà đang<br><em>xây.</em></h1>
+      <p id="copy">Tôi đã mất rất lâu để đặt viên gạch đầu tiên cho ngay ngắn.</p>
+      <a id="invitation" hidden>Chúng mình cùng xây tiếp nhé ↗</a>
+    </article>
+    
+    <footer>
+      <div class="controls"><button id="next"><span class="arrow">↓</span><span id="cue">Cuộn để xây</span></button>
+        <button id="play" aria-label="Xem tự động" aria-pressed="false"><span class="arrow">▶</span><span class="label">Xem tự động</span></button>
+      </div>
+      <div id="steps" role="group" aria-label="Chọn chương"></div>
+      <button id="sound" aria-pressed="false"><span aria-hidden="true">ııııı</span> <b>Âm thanh tắt</b></button>
+    </footer>
+    <div id="tip" hidden></div>
+  </div>
+</main>
+<dialog id="panel" aria-labelledby="heading">
+  <div class="bar"><button id="back">← Dự án</button><button id="close" aria-label="Đóng">Đóng &nbsp; ×</button></div>
+  <div id="spread"><section id="sheet"></section></div>
+</dialog>
+</body>
+</html>
