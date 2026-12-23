@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3ead7">
+<meta name="description" content="Sài Gòn qua hai lượt đi và về, từ đầu hẻm buổi sớm đến những ô cửa sáng đèn sau mưa. Một câu chuyện tương tác qua 33 dự án của Vian Nguyễn.">
+<meta property="og:title" content="Nhà đang xây · Về nhà — Vian Nguyễn">
+<meta property="og:image" content="./poster.jpg"><title>Nhà đang xây · Về nhà — Vian Nguyễn</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle fill='%23df3221' cx='15' cy='15' r='14'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-DmU8wNP5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BP2tQV0D.css">
+</head>
+<body>
+<main><div class="scene">
+<canvas id="world" tabindex="0" aria-label="Kéo ngang hoặc dùng phím trái, phải để xoay. Chạm một viên gạch hoặc nhấn Enter để xem dự án."></canvas>
+<div id="still" hidden></div>
+<header>
+<button id="home" aria-label="Vian Nguyễn, về đầu trang"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#d62916"/><path d="M7 12h6l7 15 7-15h6L20 33zM16 10h8l-4 10z" fill="#f8efdc"/></svg>
+<span>Vian Nguyễn<small>Art Director</small></span></button>
+<span id="cycle" title="Số vòng">∞  00</span><nav><button id="archive">Dự án <sup>33</sup></button><button id="bio">Về tôi</button><a id="contact">Liên hệ ↗</a></nav>
+</header>
+<article>
+<div class="left"><div id="chapter"></div><h1><span id="first"></span> <em id="second"></em></h1></div>
+<div class="right"><p id="copy"></p><a id="invitation" hidden>Cùng tôi xây tiếp ↗</a></div>
+</article>
+<div id="interaction"><button id="burst" aria-pressed="false"><svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" aria-hidden="true"><path d="M16 0v32M0 16h32M5 5l22 22M27 5 5 27M10 1l12 30M1 10l30 12M1 22l30-12M10 31 22 1"/></svg><span>Giữ để buông</span></button><span id="guide">Kéo để xoay · Chạm để bước vào ảnh</span></div>
+<button id="current"></button>
+<footer>
+<div class="controls"><button id="next"><span class="arrow">↓</span><span id="cue">Cuộn để bước</span></button>
+<button id="play" aria-label="Phát lặp" aria-pressed="false"><span class="arrow">▶</span><span class="label">Phát lặp</span></button></div>
+<div id="steps" role="group" aria-label="Chọn chương"></div>
+<div class="audio"><button id="turn" aria-pressed="false" title="Đổi chiều về nhà" aria-label="Đổi chiều về nhà"><span>↷</span> <b>Về nhà</b></button>
+<button id="sound" aria-pressed="false"><span aria-hidden="true">ııııı</span> <b>Âm thanh tắt</b></button></div>
+</footer>
+<div id="tip" hidden></div>
+</div></main>
+<dialog id="panel" aria-labelledby="heading">
+<div class="bar"><button id="back">← Dự án</button><button id="close" aria-label="Đóng">Đóng &nbsp; ×</button></div>
+<div id="spread"><section id="sheet"></section></div>
+</dialog>
+<dialog id="room" aria-labelledby="roomTitle">
+<canvas id="inside" aria-label="Vuốt, nhấn ảnh hoặc sử dụng phím mũi tên để xem ảnh tiếp theo"></canvas>
+<button id="roomExit">← Trở về</button>
+<section><h2 id="roomTitle"></h2>
+<div id="roomNav"><button id="roomPrev" aria-label="Ảnh trước">←</button><span id="roomIndex"></span><button id="roomNext" aria-label="Ảnh sau">→</button></div>
+<button id="roomDetails">Thông tin &amp; album ↗</button></section>
+</dialog>
+</body></html>
