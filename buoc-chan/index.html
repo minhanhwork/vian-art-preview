@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073e31">
+<meta name="description" content="Mỗi bước chân là một dự án. Một câu chuyện qua 33 viên gạch và một cái bóng.">
+<title>Mỗi bước chân · Vian Nguyễn</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle fill='%23df3221' cx='15' cy='15' r='14'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-C7wdDwaZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BnkxLxOg.css">
+</head>
+<body>
+<main><div class="scene">
+<canvas id="world" tabindex="0" aria-label="Kéo ngang hoặc dùng phím trái, phải để xoay. Chạm một viên gạch hoặc nhấn Enter để xem dự án."></canvas>
+<div id="still" hidden></div>
+<header>
+<button id="home" aria-label="Vian Nguyễn, về đầu trang"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#d62916"/><path d="M7 12h6l7 15 7-15h6L20 33zM16 10h8l-4 10z" fill="#f8efdc"/></svg>
+<span>Vian Nguyễn<small>Art Director</small></span></button>
+<nav><button id="archive">Dự án <sup>33</sup></button><button id="bio">Về tôi</button><a id="contact">Liên hệ ↗</a>
+<button id="sound" aria-label="Âm thanh" title="Âm thanh tắt" aria-pressed="false"><svg width="26" height="26" viewBox="0 0 26 26" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 11v4m5-8v12m5-16v20m5-15v10m5-8v6"/></svg></button></nav>
+</header>
+<article>
+<div id="story">
+<div id="chapter"></div><h1><span id="first"></span> <em id="second"></em></h1>
+<p id="copy"></p><a id="invitation" hidden>Cùng tôi xây tiếp ↗</a>
+</div>
+<div class="actions">
+<button id="next"><span class="arrow">↓</span><span id="cue">Cuộn để bước</span></button>
+<div id="interaction"><button id="hint">Bật nhạc theo bước chân</button></div>
+</div>
+</article>
+<footer>
+<div class="controls"><button id="play" aria-label="Phát lặp" aria-pressed="false"><span class="arrow">▶</span><span class="label">Phát lặp</span></button>
+<button id="turn" aria-pressed="false" title="Đi ngược" aria-label="Đi ngược"><span>↷</span> <b>Đi ngược</b></button></div>
+<div class="route"><div id="steps" role="group" aria-label="Chọn chương"></div><span id="cycle" title="Số vòng">∞  00</span></div>
+<button id="current"><img alt=""><span><small></small><strong></strong></span></button>
+</footer>
+<div id="memories" hidden><img alt=""><span></span></div>
+<div id="worlds" hidden></div>
+<div id="tip" hidden></div>
+</div></main>
+<dialog id="panel" aria-labelledby="heading">
+<div class="bar"><button id="back">← Dự án</button><button id="close" aria-label="Đóng">Đóng &nbsp; ×</button></div>
+<div id="spread"><section id="sheet"></section></div>
+</dialog>
+<dialog id="room" aria-labelledby="roomTitle">
+<canvas id="inside" aria-label="Vuốt, nhấn ảnh hoặc sử dụng phím mũi tên để xem ảnh tiếp theo"></canvas>
+<button id="roomExit">← Trở về</button>
+<section><h2 id="roomTitle"></h2>
+<div id="roomNav"><button id="roomPrev" aria-label="Ảnh trước">←</button><span id="roomIndex"></span><button id="roomNext" aria-label="Ảnh sau">→</button></div>
+<button id="roomDetails">Thông tin &amp; album ↗</button></section>
+</dialog>
+</body></html>
